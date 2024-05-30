@@ -1,6 +1,6 @@
 ## Deeltaken:
 #### [Progressive Enhancementt](https://github.com/Lmikkers/progressive-enhancement/wiki)
-> Het Web laten 'breken' door features van het platform bewust uit te zetten
+> Het maken en ontwerpen van een interactie behulp van Progressive Enhancement zodat het voor iedereen toegankelijk is.
 
 #### [JS Fundamentals](https://github.com/Lmikkers/js-fundamentals)
 > Leer zelfstanding Javascript om te gebruiken in de leertaken
